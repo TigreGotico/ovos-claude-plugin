@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.3a2](https://github.com/TigreGotico/ovos-claude-plugin/tree/0.0.3a2) (2026-11-28)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-claude-plugin/compare/0.0.3a1...0.0.3a2)
+
+**Merged pull requests:**
+
+- ci: add the informational docs standard check [\#11](https://github.com/TigreGotico/ovos-claude-plugin/pull/11) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.3a1](https://github.com/TigreGotico/ovos-claude-plugin/tree/0.0.3a1) (2026-08-31)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-claude-plugin/compare/0.0.2a1...0.0.3a1)
